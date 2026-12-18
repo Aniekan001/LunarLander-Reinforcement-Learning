@@ -128,17 +128,21 @@ For the value iteration and policy iteration, random experiences are collected a
 
 In value iteration, the state values are updated using the maximum expected action values while in policy iteration, the current policy is first evaluated then it is improved. Value iteration took 10,296 iterations while policy iteration took just 11 iterations and the average reward for value iteration was      -284.89 while for policy iteration, it was -128.42 when the discount factor was 0.99. Policy iteration performed better because it repeatedly evaluates it current action before improving it which makes it use less iterations.
 
-![Figure 1: Value Iteration-Delta against Iteration](IMAGE_URL_1)
+<img width="303" height="158" alt="image" src="https://github.com/user-attachments/assets/eda6d766-384a-4d1c-a32e-31f189d17156" />
 
-![Figure 2: Value Iteration Performance](IMAGE_URL_2)
+
+<img width="320" height="167" alt="image" src="https://github.com/user-attachments/assets/1934a1e1-4f9b-4b0d-8356-4768daedd9d5" />
+
 
 *Figure 1: Value Iteration-Delta against Iteration*
 
 *Figure 2: Value Iteration Performance*
 
-![Figure 3: Policy Iteration Convergence Graph](IMAGE_URL_3)
+<img width="320" height="166" alt="image" src="https://github.com/user-attachments/assets/eaea3859-77dd-49d8-837d-4c93aa4f579f" />
 
-![Figure 4: Policy Iteration Performance](IMAGE_URL_4)
+
+<img width="295" height="156" alt="image" src="https://github.com/user-attachments/assets/4877f921-81ec-4e59-9639-311a189148e3" />
+
 
 *Figure 3: Policy Iteration Convergence Graph*
 
@@ -150,11 +154,13 @@ Q-learning and DQN estimate their action values differently, q-learning stores d
 
 Q-learning performed better than value iteration and policy iteration because it learned directly through interactions with the environment while policy iteration used a model-based environment.
 
-![Figure 5: Q-learning Episodes Reward](IMAGE_URL_5)
+<img width="433" height="230" alt="image" src="https://github.com/user-attachments/assets/eaff45b6-d561-4cef-be21-1a92c643710e" />
+
 
 *Figure 5: Q-learning Episodes Reward*
 
-![Figure 6: DQN Episodes Rewards](IMAGE_URL_6)
+<img width="454" height="239" alt="image" src="https://github.com/user-attachments/assets/6cb9e19f-dc52-47a5-be13-70a696a80586" />
+
 
 *Figure 6: DQN Episodes Rewards*
 
